@@ -1,4 +1,4 @@
-// Please include header (lab21.h) here.
+// Please include header (lab19.h) here.
 
 int main(){
 	srand(time(0));
